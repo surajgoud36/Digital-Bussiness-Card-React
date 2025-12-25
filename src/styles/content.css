@@ -1,0 +1,18 @@
+.content{
+    margin-top: 33px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 27px;
+}
+
+.section h1{
+    margin-bottom: 5px;
+    text-align: left;
+    color: #F5F5F5;
+    font-size: 1rem;
+}
+.section p{
+    color: #DCDCDC;
+    font-size: 11px;
+    line-height: 150%;
+}
