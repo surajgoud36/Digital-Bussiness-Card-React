@@ -66,6 +66,7 @@
   font-weight: 400;
   padding: 9px;
   border-radius: 6px;
+  cursor:pointer;
 }
 .b.email {
   background-color: white;
