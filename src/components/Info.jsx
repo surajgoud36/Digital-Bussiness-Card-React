@@ -17,11 +17,11 @@ function Info() {
           suraj36.website
         </a>
         <div className="buttons-container">
-          <button className="b email">
+          <button className="b email" onClick={()=> window.location.href = "mailto:rachamallasurajgoud@gmail.com"}>
             <img src={email} alt="e-icon" />
             Email
           </button>
-          <button className="b linkedin">
+          <button className="b linkedin" onClick={()=>window.open("https://www.linkedin.com/in/surajgoud36/", "_blank", "noopener,noreferrer")}>
             <img src={linkedin} alt="l-icon" />
             LinkedIn
           </button>
